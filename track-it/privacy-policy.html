@@ -8,46 +8,46 @@
   <link rel="icon" type="image/svg+xml" href="../logo.svg">
   <style>
     :root {
-      --ink: #101416;
-      --deep: #172021;
-      --forest: #273f3a;
-      --paper: #f2eee4;
-      --mist: #d9e3dc;
-      --sand: #e3d4bd;
-      --signal: #f6c453;
-      --coral: #ba5b3c;
-      --muted: #91a6a3;
+      --ink: #061a2b;
+      --deep: #0b2740;
+      --forest: #123f60;
+      --paper: #eef6fd;
+      --mist: #cfe6f8;
+      --sand: #a9cbe4;
+      --signal: #38bdf8;
+      --coral: #1f8fc4;
+      --muted: #8fb4cf;
       --body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     }
 
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
-    body { margin: 0; color: #f4f0e8; background: var(--ink); font-family: var(--mono); }
+    body { margin: 0; color: #eef7fe; background: var(--ink); font-family: var(--mono); }
     a { color: inherit; text-decoration: none; }
     .nav, .hero, .privacy, .footer { padding-inline: clamp(24px, 6vw, 96px); }
-    .nav { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-block: 24px; border-bottom: 1px solid #334044; }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-block: 24px; border-bottom: 1px solid #1f4560; }
     .brand { color: var(--signal); font-size: 18px; font-weight: 900; letter-spacing: .08em; }
     .nav-note { color: var(--muted); font-size: 10px; letter-spacing: .14em; text-align: right; }
 
     .privacy { padding-block: clamp(80px, 10vw, 150px); background: var(--deep); }
     .section-label { display: block; color: var(--signal); font-size: 11px; letter-spacing: .2em; }
-    .privacy h2 { max-width: 780px; color: #f4f0e8; margin: 18px 0 20px; font-size: clamp(44px, 6vw, 82px); letter-spacing: -.06em; line-height: .96; }
-    .privacy-copy > p { max-width: 720px; color: #becdc5; font: 18px/1.7 var(--body); }
+    .privacy h2 { max-width: 780px; color: #f5fbff; margin: 18px 0 20px; font-size: clamp(44px, 6vw, 82px); letter-spacing: -.06em; line-height: .96; }
+    .privacy-copy > p { max-width: 720px; color: #b6d2e7; font: 18px/1.7 var(--body); }
     .privacy-content { max-width: 780px; }
     .privacy-content h3 { color: var(--signal); font-size: 22px; margin: 42px 0 14px; }
-    .privacy-content p { color: #becdc5; font: 17px/1.7 var(--body); margin: 14px 0; }
-    .privacy-content ul { margin: 14px 0; padding-left: 24px; color: #becdc5; font: 17px/1.7 var(--body); }
+    .privacy-content p { color: #b6d2e7; font: 17px/1.7 var(--body); margin: 14px 0; }
+    .privacy-content ul { margin: 14px 0; padding-left: 24px; color: #b6d2e7; font: 17px/1.7 var(--body); }
     .privacy-content li { margin-bottom: 8px; }
-    .privacy-content strong { color: #f4f0e8; }
+    .privacy-content strong { color: #f5fbff; }
     .privacy-content a { color: var(--signal); text-decoration: underline; }
-    hr.lang-sep { border: 0; border-top: 1px solid #334044; margin: 64px 0; }
+    hr.lang-sep { border: 0; border-top: 1px solid #1f4560; margin: 64px 0; }
 
-    .footer { padding-top: clamp(80px, 10vw, 150px); padding-bottom: 42px; text-align: center; background: radial-gradient(circle at 50% 0, #6f3c2d 0, var(--deep) 46%); }
-    .footer h2 { max-width: 800px; margin-inline: auto; font-size: clamp(44px, 6vw, 82px); margin: 18px 0 20px; color: #f4f0e8; letter-spacing: -.06em; line-height: .96; }
-    .footer p { max-width: 560px; margin-inline: auto; color: #c1cdc5; font: 18px/1.6 var(--body); }
+    .footer { padding-top: clamp(80px, 10vw, 150px); padding-bottom: 42px; text-align: center; background: radial-gradient(circle at 50% 0, #0e4c74 0, var(--deep) 46%); }
+    .footer h2 { max-width: 800px; margin-inline: auto; font-size: clamp(44px, 6vw, 82px); margin: 18px 0 20px; color: #f5fbff; letter-spacing: -.06em; line-height: .96; }
+    .footer p { max-width: 560px; margin-inline: auto; color: #b6d2e7; font: 18px/1.6 var(--body); }
     .button { display: inline-block; padding: 15px 23px; border: 1px solid transparent; border-radius: 999px; font-weight: 900; color: var(--ink); background: var(--signal); margin-top: 10px; }
-    .footer-meta { margin-top: 90px; color: #8da29b !important; font: 10px/1.6 var(--mono) !important; letter-spacing: .08em; }
+    .footer-meta { margin-top: 90px; color: #7fa6c2 !important; font: 10px/1.6 var(--mono) !important; letter-spacing: .08em; }
 
     @media (max-width: 560px) {
       .nav { align-items: flex-start; flex-direction: column; }
