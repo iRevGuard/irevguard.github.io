@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Track it — a local-first gym and body weight tracker for Android and iOS.">
+  <title>Track it — IRevGuard Apps</title>
+  <link rel="icon" type="image/svg+xml" href="./logo.svg">
+  <style>
+    :root {
+      --ink: #101416;
+      --deep: #172021;
+      --forest: #273f3a;
+      --paper: #f2eee4;
+      --mist: #d9e3dc;
+      --sand: #e3d4bd;
+      --signal: #f6c453;
+      --coral: #ba5b3c;
+      --muted: #91a6a3;
+      --body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: #f4f0e8; background: var(--ink); font-family: var(--mono); }
+    a { color: inherit; text-decoration: none; }
+    .nav, .hero, .privacy, .footer { padding-inline: clamp(24px, 6vw, 96px); }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-block: 24px; border-bottom: 1px solid #334044; }
+    .brand { color: var(--signal); font-size: 18px; font-weight: 900; letter-spacing: .08em; }
+    .nav-note { color: var(--muted); font-size: 10px; letter-spacing: .14em; text-align: right; }
+
+    .hero { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(270px, .8fr); gap: clamp(42px, 6vw, 100px); padding-block: clamp(86px, 10vw, 150px); background: radial-gradient(circle at 84% 22%, #293c3a 0, var(--ink) 42%), linear-gradient(135deg, #182322, var(--ink)); }
+    .eyebrow, .section-label { display: block; color: var(--signal); font-size: 11px; letter-spacing: .2em; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2, h3 { letter-spacing: -.06em; line-height: .96; }
+    h1 { max-width: 850px; margin: 22px 0 34px; color: #fffaf0; font-size: clamp(52px, 8vw, 112px); }
+    h1 em { color: var(--signal); font-style: normal; }
+    .hero-copy > p { max-width: 650px; color: #bdcbc7; font: 20px/1.65 var(--body); }
+    .actions { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 38px; }
+    .button { display: inline-block; padding: 15px 23px; border: 1px solid transparent; border-radius: 999px; font-weight: 900; transition: transform .15s ease, filter .15s ease; }
+    .button:hover { transform: translateY(-3px); filter: brightness(1.08); }
+    .button-primary { color: var(--ink); background: var(--signal); }
+    .button-secondary { color: #d6e0d9; border-color: #5a6f6a; }
+    .hero-panel { align-self: end; padding: 30px; border: 1px solid #536965; background: linear-gradient(155deg, #233936, #192321); box-shadow: 12px 12px 0 var(--signal); }
+    .hero-panel .section-label { margin-bottom: 30px; }
+    .hero-panel h2 { margin-bottom: 18px; font-size: 42px; }
+    .hero-panel p { color: #c6d4ce; font: 16px/1.6 var(--body); }
+
+    .privacy { padding-block: clamp(80px, 10vw, 150px); background: var(--deep); }
+    .privacy h2 { max-width: 780px; color: #f4f0e8; margin: 18px 0 20px; font-size: clamp(44px, 6vw, 82px); }
+    .privacy-copy > p { max-width: 720px; color: #becdc5; font: 18px/1.7 var(--body); }
+    .privacy-content { max-width: 780px; }
+    .privacy-content h3 { color: var(--signal); font-size: 22px; margin: 42px 0 14px; }
+    .privacy-content p { color: #becdc5; font: 17px/1.7 var(--body); margin: 14px 0; }
+    .privacy-content ul { margin: 14px 0; padding-left: 24px; color: #becdc5; font: 17px/1.7 var(--body); }
+    .privacy-content li { margin-bottom: 8px; }
+    .privacy-content strong { color: #f4f0e8; }
+
+    .footer { padding-top: clamp(80px, 10vw, 150px); padding-bottom: 42px; text-align: center; background: radial-gradient(circle at 50% 0, #6f3c2d 0, var(--deep) 46%); }
+    .footer h2 { max-width: 800px; margin-inline: auto; font-size: clamp(44px, 6vw, 82px); margin: 18px 0 20px; color: #f4f0e8; }
+    .footer p { max-width: 560px; margin-inline: auto; color: #c1cdc5; font: 18px/1.6 var(--body); }
+    .footer .button { margin-top: 10px; }
+    .footer-meta { margin-top: 90px; color: #8da29b !important; font: 10px/1.6 var(--mono) !important; letter-spacing: .08em; }
+
+    @media (max-width: 850px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero-panel { max-width: 520px; }
+    }
+    @media (max-width: 560px) {
+      .nav { align-items: flex-start; flex-direction: column; }
+      .nav-note { text-align: left; }
+      h1 { font-size: clamp(48px, 16vw, 76px); }
+      .hero-panel { box-shadow: 7px 7px 0 var(--signal); }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="./index.html">IREVGUARD / APPS</a>
+    <span class="nav-note"><a href="./index.html">← Back to all apps</a></span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">05 / TRAIN</span>
+        <h1>Track <em>it</em></h1>
+        <p>A focused gym and body weight tracker for Android and iOS. Log sets, weights, personal records, rest timers, and body weight trends — stored locally on your device.</p>
+        <div class="actions">
+          <a class="button button-primary" href="./track-it/privacy-policy.html">Read the privacy policy</a>
+          <a class="button button-secondary" href="#privacy">Summary &amp; data handling</a>
+        </div>
+      </div>
+      <aside class="hero-panel">
+        <span class="section-label">THE FACTS</span>
+        <h2>Your gym log.</h2>
+        <p>Body weight chart · strength 1RM tracking · rest timer · plate calculator · JSON backups · consent before ads · no account</p>
+      </aside>
+    </section>
+
+    <section class="privacy" id="privacy">
+      <div class="privacy-copy">
+        <span class="section-label">PRIVACY OVERVIEW</span>
+        <h2>Your workouts stay on your device.</h2>
+        <p><strong>Effective date:</strong> 6 December 2026</p>
+        <p>Track it stores all workouts, exercises, body weight entries, and settings locally on your device without an account or our own servers.</p>
+      </div>
+      <div class="privacy-content">
+        <h3>Advertising &amp; Consent</h3>
+        <p>Track it shows a banner ad at the bottom of the screen via <strong>Google AdMob</strong>. In the EEA, UK and Switzerland, a Google-certified GDPR consent dialog (IAB TCF v2) is presented before any ads are requested, and on iOS 14.5+ Apple's App Tracking Transparency prompt is shown.</p>
+        <p>You can review the full bilingual privacy policy (English &amp; Deutsch) on the dedicated page:</p>
+        <p><a class="button button-primary" href="./track-it/privacy-policy.html">Open full Privacy Policy →</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <h2>Make room for better software.</h2>
+    <p>Follow the projects, try the apps, and tell us what deserves a sharper second pass.</p>
+    <a class="button button-primary" href="https://github.com/iRevGuard/irevguard.github.io/issues/new">Get in touch</a>
+    <p class="footer-meta">IREVGUARD APPS / CodeView X · Local Tasks · Street Runner · Substitute · Track it</p>
+  </footer>
+</body>
+</html>
